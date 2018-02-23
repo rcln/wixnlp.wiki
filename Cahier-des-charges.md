@@ -26,6 +26,7 @@ Notre projet consistera à mettre en place une interface utilisateur qui exploit
 
 ***
 
+![cas](https://drive.google.com/open?id=1oUJwZkTTHx3S9fYx7wSs4xWyd6YLR7WJ)
 # Hiérarchisation des cas d’utilisation
 * Cas les plus prioritaires :
   * Entrer un texte en wixarika ou en espagnol

@@ -93,6 +93,7 @@ Acteur : Utilisateur
 Description : L’utilisateur entre une nouvelle traduction.
 
 Scenarii :
+
   1- Le site affiche une traduction.
 
   2- L’utilisateur entre une nouvelle traduction.

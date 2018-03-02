@@ -138,7 +138,7 @@ Extension :
 * C Interactions Interface/Outil
   * C.1 Saisie dans une langue puis affichage de la traduction dans l’autre
   * C.2 Permettre l’amélioration de la traduction
-     *C.2.1 Mise en place d’une base de donnée
+    *C.2.1 Mise en place d’une base de donnée
 *D Tests Finaux
 
 

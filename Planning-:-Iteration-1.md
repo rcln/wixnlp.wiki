@@ -14,7 +14,7 @@
 2. Installation du logiciel en local et production des premières traduction par Alexis
 
 # Produits de l'iteration
-1. Deux interfaces web différentes à présenter au client
+1. Interface web à présenter au client
 2. Plusieurs Screenshots montrant les traductions à partir du logiciel
 
 # Plan de réunion

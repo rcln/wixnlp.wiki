@@ -1,8 +1,3 @@
-# Table of contents
-
-* Buts
-* Produits de l'iteration
-
 == Buts ==
 1. Amélioration site web
 2. Interactions Web/Serveur 

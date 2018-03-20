@@ -4,5 +4,5 @@
 
 == Produits de l'iteration ==
 # Nouvelle interface
-# Possibilité de traduire du Wixarika -> Espagnol depuis la page internet.
+# Possibilité de traduire dans les 2 sens depuis la page internet.
 
